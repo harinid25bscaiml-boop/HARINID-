@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Search</title>
+</head>
+<body>
+
+    <form action="https://formsubmit.io/send/YOUR_EMAIL@example.com" method="POST">
+        
+        <!-- Anti-spam field -->
+        <input name="_formsubmit_id" type="text" style="display:none">
+
+        <input
+            type="text"
+            name="search_query"
+            placeholder="Search here..."
+            required
+        >
+
+        <button type="submit">Search</button>
+    </form>
+
+</body>
+</html>
